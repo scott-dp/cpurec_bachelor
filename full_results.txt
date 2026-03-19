@@ -1,0 +1,6 @@
+C:\Users\scott\Documents\data\6.semester\bachelor\cpu_rec\full_firmware\DUE5000-D.4.1.0.datfull(0x20f8c)  None                               chunk(0x1000;2)     ARM_Thumb 
+C:\Users\scott\Documents\data\6.semester\bachelor\cpu_rec\full_firmware\DUE6001-D.2.8.7.datfull(0xca5c)   None                               chunk(0x100;2)      6502      
+C:\Users\scott\Documents\data\6.semester\bachelor\cpu_rec\full_firmware\DUE6002-D.3.3.0.datfull(0xf2ad)   None                               chunk(0x180;3)      6502      
+C:\Users\scott\Documents\data\6.semester\bachelor\cpu_rec\full_firmware\DUE6100-D.4.2.0.datfull(0x1ef50)  None                               chunk(0x800;2)      ARM_Thumb 
+C:\Users\scott\Documents\data\6.semester\bachelor\cpu_rec\full_firmware\DUE8000-D.4.0.1.datfull(0xe0f5)   None                               chunk(0x100;2)      6502      
+C:\Users\scott\Documents\data\6.semester\bachelor\cpu_rec\full_firmware\SCE6010-D.3.1.3.datfull(0x8718)   None                               chunk(0x200;2)      6502      

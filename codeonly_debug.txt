@@ -1,0 +1,1 @@
+C:\Users\scott\Documents\data\6.semester\bachelor\cpu_rec\codeonly_bins\DUE5000-D.4.0.3_codeonly.binfull(0x1171e)  None                               chunk(0x800;2)      ARM_Thumb 

@@ -1,0 +1,6 @@
+C:\Users\scott\Documents\data\6.semester\bachelor\cpu_rec\codeonly_bins\DUE5000-D.4.0.3_codeonly.binfull(0x1171e)  None                               chunk(0x800;2)      ARM_Thumb 
+C:\Users\scott\Documents\data\6.semester\bachelor\cpu_rec\codeonly_bins\DUE6001-D.3.4.4_codeonly.binfull(0x2800)   None                               chunk(0x0;0)        None      
+C:\Users\scott\Documents\data\6.semester\bachelor\cpu_rec\codeonly_bins\DUE6002-D.3.4.0_codeonly.binfull(0x2000)   None                               chunk(0x40;1)       XtensaEB  
+C:\Users\scott\Documents\data\6.semester\bachelor\cpu_rec\codeonly_bins\DUE6100-D.4.3.1_codeonly.binfull(0x12492)  None                               chunk(0x400;2)      ARM_Thumb 
+C:\Users\scott\Documents\data\6.semester\bachelor\cpu_rec\codeonly_bins\DUE8000-D.4.4.1_codeonly.binfull(0x1800)   None                               chunk(0x0;0)        None      
+C:\Users\scott\Documents\data\6.semester\bachelor\cpu_rec\codeonly_bins\SCE6010-D.3.2.0_codeonly.binfull(0x2000)   None                               chunk(0x0;0)        None      
